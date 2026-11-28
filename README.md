@@ -1,4 +1,13 @@
-# SEO Article Generator
+# auto-seo
+
+> An agentic pipeline that turns a topic into a publish-ready article. It researches the live SERP, plans with a council of models (Claude, Gemini, Codex), writes, scores itself on 13 dimensions and edits until the review passes.
+
+- **Multi-model consensus:** competitor analysis, scoring and review fan out across providers and are merged.
+- **Hybrid quality gate:** 7 algorithmic checks plus 6 LLM-judged dimensions, with an edit loop capped at 10 rounds by default.
+- **Resumable jobs:** every step saves its result to Postgres, so a failed run resumes from its last completed step.
+- **Beyond articles:** AEO readiness scoring, query fan-out gap analysis and brand-mention monitoring across ChatGPT, Perplexity, Gemini and Claude.
+
+**See a real run:** [a generated article on RAG](examples/articles/how-to-implement-retrieval-augmented-generation.md) and [the full pipeline output behind it](examples/pipeline/generated-article-medium.json).
 
 Backend service that generates SEO-optimized articles using an agent-based pipeline. It also includes AEO scoring/query fan-out tooling and brand mention monitoring across AI platforms. For article generation, it takes a topic, analyzes the competitive SERP landscape, and produces a publish-ready article with SEO metadata, keyword analysis, linking suggestions, quality scoring, JSON-LD schema markup, and content humanization.
 
